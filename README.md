@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/card.png" alt="Verdict.AI" width="100%"></p>
+<p align="center"><img src="docs/card.svg" alt="Tribunal" width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/shahmahmudhasanrhythm/ai-adjudicator/actions/workflows/tests.yml"><img src="https://github.com/shahmahmudhasanrhythm/ai-adjudicator/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
@@ -7,7 +7,9 @@
   <img src="https://img.shields.io/badge/license-MIT-5eead4" alt="MIT license">
 </p>
 
-Verdict.AI takes a technical proposal (for example "run a sensor network on 5 W solar panels in the Sahara") and puts it on trial. Four LLM agents argue over it in sequence, check it against a knowledge base, and return a scored verdict with citations.
+<p align="center"><sub>formerly <b>Verdict.AI</b></sub></p>
+
+Tribunal takes a technical proposal (for example "run a sensor network on 5 W solar panels in the Sahara") and puts it on trial. Four LLM agents argue over it in sequence, check it against a knowledge base, and return a scored verdict with citations.
 
 ## How it works
 
